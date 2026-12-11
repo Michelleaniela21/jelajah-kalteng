@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami - Jelajah Kalteng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">Jelajah Kalteng</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#destinasi">Destinasi</a></li>
+            <li><a href="index.html#kuliner">Kuliner</a></li>
+            <li><a href="index.html#hotel">Hotel</a></li>
+            <li><a href="index.html#daftar">Daftar</a></li>
+            <li><a href="testimoni.html">Testimoni</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="sitemap.html">Peta Situs</a></li>
+            <li><a href="index.html#tentang">Tentang Kami</a></li>
+        </ul>
+    </nav>
+
+    <section class="daftar-section kontak-section">
+        <p class="section-label">HUBUNGI KAMI</p>
+        <h2>Punya Pertanyaan?</h2>
+        <p class="section-description">
+            Tanyakan seputar destinasi, kuliner, atau penginapan di
+            Kalimantan Tengah. Kami akan membalas secepatnya.
+        </p>
+
+        <div class="kontak-info">
+            <div class="kontak-card">
+                <h3>Email</h3>
+                <p><a href="mailto:GANTI_EMAIL_KAMU">GANTI_EMAIL_KAMU</a></p>
+            </div>
+            <div class="kontak-card">
+                <h3>Wilayah Informasi</h3>
+                <p>Kalimantan Tengah, Indonesia</p>
+            </div>
+        </div>
+
+        <form class="form-box" name="kontak" method="POST" action="terima-kasih.html" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="kontak">
+            <p class="hp-field"><label>Jangan diisi: <input name="bot-field"></label></p>
+            <div class="form-row">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required >
+            </div>
+            <div class="form-row">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" name="email" placeholder="contoh@email.com" required >
+            </div>
+            <div class="form-row">
+                <label for="pesan">Pesan atau Pertanyaan</label>
+                <textarea id="pesan" name="pesan" rows="5" placeholder="Tanyakan seputar destinasi, kuliner, atau penginapan..." required></textarea>
+            </div>
+
+            <button type="submit" class="daftar-button">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <h3>Jelajah Kalteng</h3>
+
+        <p class="footer-tagline">
+            Temukan pesona alam dan budaya Kalimantan Tengah.
+        </p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a> |
+            <a href="#destinasi">Destinasi</a> |
+            <a href="#kuliner">Kuliner</a> |
+            <a href="#hotel">Hotel</a> |
+            <a href="#daftar">Daftar</a> |
+            <a href="kontak.html">Kontak</a> |
+            <a href="sitemap.html">Peta Situs</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Jelajah Kalteng
+        </p>
+    </footer>
+
+
+</body>
+</html>
